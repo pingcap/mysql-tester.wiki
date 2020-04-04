@@ -6,7 +6,7 @@ To run tests, your current working directory should contain two sub-directories:
 
 ## Connecting to a TiDB or MySQL server
 
-By default, this test framework connects to a server at `127.0.0.1` at port `4000`, with `root` user and an empty password. If you want to change the default configuration, please explicitly specifies the `--host`/`--port`/`--user`/`--passwd` options.
+By default, this test framework connects to a server at `127.0.0.1` at port `4000`, with `root` user and an empty password. If you want to change the default configuration, please explicitly specify the `--host`/`--port`/`--user`/`--passwd` options.
 
 Example 1, connection to a TiDB or MyQSL server at `127.0.0.1:3306`, with user `root` and empty password:
 ```sh
