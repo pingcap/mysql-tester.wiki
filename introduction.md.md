@@ -1,0 +1,1 @@
+This document describes the usage of MySQL Tester. Including how to connect to a test server, how to write and run tests.
